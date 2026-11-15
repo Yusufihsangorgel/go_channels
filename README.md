@@ -232,12 +232,9 @@ stable across runs; `benchmark/throughput_benchmark.dart` measures the raw
 round-trip rate separately.
 
 Dart is landing shared-memory multithreading (`Isolate.runShared`, tracked in
-[dart-lang/sdk#56841](https://github.com/dart-lang/sdk/issues/56841)). As that
-stabilizes, `go_channels` will offer a shared-memory execution path behind a
-capability check, and the same channel and `select` code will run across
-threads unchanged.
+[dart-lang/sdk#56841](https://github.com/dart-lang/sdk/issues/56841)). This
+package will not add a path for it.
 
 ## Status
 
-No new releases are planned. The surface is small and follows Go's, and every
-public type is `final`.
+No new releases are planned. The last release on pub.dev is 1.1.1.
