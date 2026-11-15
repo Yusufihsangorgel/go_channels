@@ -1,5 +1,9 @@
 # go_channels
 
+**Status:** no new releases are planned. For most code, `Stream` and
+`StreamQueue` cover the same ground, as [Against Stream and
+StreamQueue](#against-stream-and-streamqueue) shows.
+
 Go-style concurrency for Dart: typed channels, a faithful `select` over many
 channel operations, and structured task scopes with cooperative cancellation.
 
@@ -235,7 +239,5 @@ threads unchanged.
 
 ## Status
 
-Stable at 1.0.0. The surface is small and follows Go's, which makes reshaping
-unlikely; every public type is `final`, which leaves room to add to the
-package (the shared-memory path above, for one) without breaking callers.
-Issues and feedback are welcome.
+No new releases are planned. The surface is small and follows Go's, and every
+public type is `final`.
